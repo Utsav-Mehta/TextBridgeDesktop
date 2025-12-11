@@ -1,0 +1,8 @@
+customtkinter
+mss
+Pillow
+SpeechRecognition
+pyaudio
+google-generativeai
+pygetwindow
+pyttsx3
